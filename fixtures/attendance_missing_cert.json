@@ -1,0 +1,25 @@
+{
+  "tenant_id": "clinic-pcp-01",
+  "subject_id": "synth-patient-209",
+  "policy_version": "tpl-attend-v3",
+  "feed_current": true,
+  "scope_complete": false,
+  "template": {
+    "id": "visit-attendance-v3",
+    "fields": [
+      {
+        "id": "visit_date",
+        "label": "Encounter Date",
+        "source_key": "encounter_date",
+        "requires_certification": false
+      },
+      {
+        "id": "return_to_work_date",
+        "label": "Cleared Return Date",
+        "source_key": null,
+        "requires_certification": true
+      }
+    ]
+  },
+  "records": []
+}

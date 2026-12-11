@@ -1,0 +1,12 @@
+{
+  "name": "form-without-function",
+  "version": "0.1.0",
+  "description": "Form Without Function: Fill the fields, not the gaps in reality.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/formfill"
+  ]
+}

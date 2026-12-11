@@ -1,0 +1,17 @@
+{
+  "name": "form-without-function-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "form-without-function",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/form-without-function"
+      },
+      "description": "Form Without Function: Fill the fields, not the gaps in reality.",
+      "version": "0.1.0"
+    }
+  ]
+}

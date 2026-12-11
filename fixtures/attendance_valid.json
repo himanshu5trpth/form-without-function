@@ -1,0 +1,47 @@
+{
+  "tenant_id": "clinic-pcp-01",
+  "subject_id": "synth-patient-104",
+  "policy_version": "tpl-attend-v3",
+  "feed_current": true,
+  "scope_complete": true,
+  "template": {
+    "id": "visit-attendance-v3",
+    "fields": [
+      {
+        "id": "patient_label",
+        "label": "Synthetic Patient ID",
+        "source_key": "subject_id",
+        "requires_certification": false
+      },
+      {
+        "id": "visit_date",
+        "label": "Encounter Date",
+        "source_key": "encounter_date",
+        "requires_certification": false
+      },
+      {
+        "id": "clinic_site",
+        "label": "Clinic Site",
+        "source_key": "site_name",
+        "requires_certification": false
+      },
+      {
+        "id": "work_restriction",
+        "label": "Clinician Work Restriction Attestation",
+        "source_key": null,
+        "requires_certification": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "ENC-881",
+      "version": "1",
+      "effective_at": "2026-12-09T15:30:00Z",
+      "data": {
+        "encounter_date": "2026-12-09",
+        "site_name": "Northside Synthetic Primary Care"
+      }
+    }
+  ]
+}
